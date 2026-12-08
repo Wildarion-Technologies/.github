@@ -2,22 +2,27 @@ name: Token Monitor Card
 
 on:
   schedule:
-    # Run every hour at minute 15 (avoid top-of-hour congestion)
+    # Run every hour at minute 15
     - cron: '15 * * * *'
-  workflow_dispatch: {}  # Allow manual trigger
+  workflow_dispatch: {}
   push:
     paths:
       - 'profile/scripts/render-wildarion-token-monitor.mjs'
       - 'profile/scripts/fonts.json'
+      - 'profile/scripts/claude-token-tracker.mjs'
 
 permissions:
-  contents: write  # Needed to push updated SVGs
+  contents: write
 
 jobs:
   render:
     name: Render token monitor SVGs
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # Set this in GitHub repo secrets as TOKEN_MONITOR_STATS_API
+      # Example: https://your-tunnel.ngrok-free.app/api/public/stats
+      TOKEN_MONITOR_STATS_API: ${{ secrets.TOKEN_MONITOR_STATS_API }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -25,11 +30,16 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fetch-depth: 0
 
+      - name: Configure Git
+        run: |
+          git config --global protocol.version 2
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
 
       - name: Render token monitor cards
         working-directory: ./profile
@@ -50,8 +60,6 @@ jobs:
       - name: Commit and push updates
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
           git add profile/assets/token-monitor-dark.svg profile/assets/token-monitor-light.svg
           git commit -m "chore: update token monitor cards [skip ci]"
           git push

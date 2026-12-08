@@ -1,0 +1,48 @@
+<svg width="840" height="270" viewBox="0 0 840 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Hello, I am Wildarion</title>
+  <desc id="desc">Hello, I am Wildarion. 15,040,560 tokens · 45-day streak, live from Token Monitor.</desc>
+  <defs>
+    <linearGradient id="rule" x1="190" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4f46e5" stop-opacity="0"/>
+      <stop offset=".16" stop-color="#4f46e5" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="190" y1="0" x2="650" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818cf8" stop-opacity="0"/>
+      <stop offset=".16" stop-color="#818cf8" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="soften" x="-5%" y="-300%" width="110%" height="700%">
+      <feGaussianBlur stdDeviation=".6"/>
+    </filter>
+  </defs>
+  <style>
+
+    .headline { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .counter { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .headline { animation: rise .9s cubic-bezier(.2,.6,.2,1) both; }
+    .hairline { stroke-dasharray: 1 2; animation: draw 2.4s cubic-bezier(.45,0,.2,1) .4s both; }
+    .pulse { animation: comet 9s linear 4s infinite; }
+    .now { transform-box: fill-box; transform-origin: center; animation: fade .7s ease-out 2.5s both, beat 9s ease-in-out 4s infinite; }
+    .counter { animation: fade .8s ease-out 1.5s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: none; } }
+    @keyframes draw { from { stroke-dashoffset: 1.35; } to { stroke-dashoffset: 0; } }
+    @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes comet {
+      0% { stroke-dashoffset: .2; animation-timing-function: cubic-bezier(.5,.05,.55,.95); }
+      26% { stroke-dashoffset: -.93; animation-timing-function: linear; }
+      30%, 100% { stroke-dashoffset: -1.14; }
+    }
+    @keyframes beat { 0%, 26% { transform: none; } 31% { transform: scale(1.5); } 43%, 100% { transform: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      .headline, .hairline, .pulse, .now, .counter { animation: none; }
+    }
+  </style>
+  <text class="headline" x="420" y="102" text-anchor="middle" fill="#1F2328" font-size="42" font-weight="600" letter-spacing="-.4">Hello, I am Wildarion</text>
+  <path class="hairline" pathLength="1" d="M190 168C201.33 168 212.67 168 224 168C231.33 168 238.67 156.78 246 155.4C250.64 154.53 255.29 154.18 259.93 153.74C264.57 153.3 269.22 152.64 273.86 152.64C278.51 152.64 283.15 153.29 287.79 153.8C292.44 154.31 297.08 155.1 301.72 156.02C306.37 156.95 311.01 159.48 315.66 159.72C320.3 159.96 324.94 160.11 329.59 160.11C334.23 160.11 338.87 156.83 343.52 155.53C348.16 154.23 352.8 152.32 357.45 152.14C362.09 151.96 366.74 151.84 371.38 151.84C376.02 151.84 380.67 152.74 385.31 153.48C389.95 154.22 394.6 155.64 399.24 156.91C403.89 158.18 408.53 161.11 413.17 161.2C417.82 161.28 422.46 161.33 427.1 161.33C431.75 161.33 436.39 158.05 441.03 156.44C445.68 154.83 450.32 151.99 454.97 151.67C459.61 151.36 464.25 151.14 468.9 151.14C473.54 151.14 478.18 153.02 482.83 154.05C487.47 155.07 492.11 156.27 496.76 157.29C501.4 158.31 506.05 160.2 510.69 160.2C515.33 160.2 519.98 159.58 524.62 158.86C529.26 158.14 533.91 154.68 538.55 153.08C543.2 151.49 547.84 149 552.48 149C557.13 149 561.77 149.05 566.41 149.13C571.06 149.21 575.7 150.77 580.34 151.79C584.99 152.81 589.63 154.08 594.28 155.41C598.92 156.73 603.56 159.8 608.21 159.8C612.85 159.8 617.49 159.79 622.14 159.78C626.78 159.76 631.43 155.99 636.07 154.66C640.71 153.33 645.36 152.47 650 151.38" stroke="url(#rule)" stroke-width="1.5"/>
+  <path class="pulse" pathLength="1" d="M190 168C201.33 168 212.67 168 224 168C231.33 168 238.67 156.78 246 155.4C250.64 154.53 255.29 154.18 259.93 153.74C264.57 153.3 269.22 152.64 273.86 152.64C278.51 152.64 283.15 153.29 287.79 153.8C292.44 154.31 297.08 155.1 301.72 156.02C306.37 156.95 311.01 159.48 315.66 159.72C320.3 159.96 324.94 160.11 329.59 160.11C334.23 160.11 338.87 156.83 343.52 155.53C348.16 154.23 352.8 152.32 357.45 152.14C362.09 151.96 366.74 151.84 371.38 151.84C376.02 151.84 380.67 152.74 385.31 153.48C389.95 154.22 394.6 155.64 399.24 156.91C403.89 158.18 408.53 161.11 413.17 161.2C417.82 161.28 422.46 161.33 427.1 161.33C431.75 161.33 436.39 158.05 441.03 156.44C445.68 154.83 450.32 151.99 454.97 151.67C459.61 151.36 464.25 151.14 468.9 151.14C473.54 151.14 478.18 153.02 482.83 154.05C487.47 155.07 492.11 156.27 496.76 157.29C501.4 158.31 506.05 160.2 510.69 160.2C515.33 160.2 519.98 159.58 524.62 158.86C529.26 158.14 533.91 154.68 538.55 153.08C543.2 151.49 547.84 149 552.48 149C557.13 149 561.77 149.05 566.41 149.13C571.06 149.21 575.7 150.77 580.34 151.79C584.99 152.81 589.63 154.08 594.28 155.41C598.92 156.73 603.56 159.8 608.21 159.8C612.85 159.8 617.49 159.79 622.14 159.78C626.78 159.76 631.43 155.99 636.07 154.66C640.71 153.33 645.36 152.47 650 151.38" stroke="url(#pulseGrad)" stroke-width="1.8" stroke-dasharray=".07 1.35" stroke-dashoffset=".2" filter="url(#soften)" opacity=".85"/>
+  <circle class="now" cx="650" cy="151.3767267496558" r="2.4" fill="#4f46e5"/>
+  <text class="counter" x="420" y="219" text-anchor="middle" font-size="14.5" letter-spacing=".2"><tspan fill="#3D444D">15,040,560 tokens</tspan><tspan fill="#6E7781"> · 45-day streak</tspan></text>
+</svg>
