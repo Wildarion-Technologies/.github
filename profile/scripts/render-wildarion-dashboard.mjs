@@ -11,8 +11,8 @@ const ACTIVITY_API = process.env.GITHUB_ACTIVITY_API
 const TOKEN_API = process.env.TOKEN_MONITOR_STATS_API
   || 'http://localhost:3456/api/public/stats';
 
-const WIDTH = 1200;
-const HEIGHT = 200;
+const WIDTH = 1000;
+const HEIGHT = 180;
 
 const THEMES = {
   dark: {
@@ -212,8 +212,8 @@ function renderSvg(activityData, tokenData, theme) {
   };
 
   const maxVal = Math.max(...Object.values(series).flat(), 1);
-  const chartLeft = 50;
-  const chartRight = WIDTH - 50;
+  const chartLeft = 40;
+  const chartRight = WIDTH - 40;
   const chartBottom = 155;
   const chartTop = 35;
   const chartHeight = chartBottom - chartTop;
@@ -285,29 +285,25 @@ ${FONTS.faces.map(f => `    @font-face { font-family: '${f.family}'; font-style:
     return `<path class="sparkline" d="${sparklines[m.key]}" stroke="${color}" stroke-width="1.5" fill="none" opacity="0.7" stroke-linecap="round" stroke-linejoin="round"/>`;
   }).join('')}
 
-  <!-- Stat cards in single row -->
-  ${METRICS.map((m, i) => {
+  <!-- Stat cards in single row (9 items: 8 metrics + 1 token) -->
+  ${[...METRICS, { key: 'tokens', label: 'AI Tokens (30d)', color: { dark: t.accent, light: t.accent }, icon: '◆', isToken: true }].map((m, i) => {
     const color = theme === 'dark' ? m.color.dark : m.color.light;
-    const value = exactNumber(stats[m.key]);
-    const x = 60 + i * 142;
+    const value = m.isToken ? `${tokenText} tokens${tokenStreakText}` : exactNumber(stats[m.key]);
+    const cardWidth = 105;
+    const startX = 20;
+    const gap = 5;
+    const x = startX + i * (cardWidth + gap);
     return `
-    <g class="stat" style="--i: ${i};" transform="translate(${x}, 165)">
-      <rect x="0" y="0" width="132" height="30" rx="6" fill="${t.cardBg}" stroke="${t.border}" stroke-width="0.5"/>
-      <text x="8" y="19" class="mono" fill="${color}" font-size="13" font-weight="600">${m.icon} ${value}</text>
-      <text x="8" y="28" class="subhead" fill="${t.muted}" font-size="9">${m.label}</text>
+    <g class="stat" style="--i: ${i};" transform="translate(${x}, ${HEIGHT - 28})">
+      <rect x="0" y="0" width="${cardWidth}" height="24" rx="4" fill="${t.cardBg}" stroke="${m.isToken ? t.accent : t.border}" stroke-width="${m.isToken ? 1 : 0.5}"/>
+      <text x="6" y="15" class="mono" fill="${color}" font-size="11" font-weight="600">${m.icon} ${value}</text>
+      <text x="6" y="22" class="subhead" fill="${t.muted}" font-size="8">${m.label}</text>
     </g>`;
   }).join('')}
 
-  <!-- Token stat at far right -->
-  <g class="stat" style="--i: ${METRICS.length};" transform="translate(${WIDTH - 190}, 165)">
-    <rect x="0" y="0" width="180" height="30" rx="6" fill="${t.cardBg}" stroke="${t.accent}" stroke-width="1" filter="url(#glow)"/>
-    <text x="10" y="19" class="mono" fill="${t.accent}" font-size="13" font-weight="600">◆ ${tokenText} tokens${tokenStreakText}</text>
-    <text x="10" y="28" class="subhead" fill="${t.muted}" font-size="9">AI Token Usage (30d)</text>
-  </g>
-
   <!-- Header -->
-  <text x="${WIDTH / 2}" y="22" text-anchor="middle" class="headline" fill="url(#accentGrad)" font-size="${FONTS.headline.size}" font-weight="${FONTS.headline.weight}" letter-spacing="${FONTS.headline.tracking}">Wildarion Technologies</text>
-  <text x="${WIDTH / 2}" y="36" text-anchor="middle" class="subhead" fill="${t.subhead}" font-size="11">GitHub Org Activity (30d)  •  AI Token Usage  •  Updated ${new Date().toLocaleDateString()}</text>
+  <text x="${WIDTH / 2}" y="18" text-anchor="middle" class="headline" fill="url(#accentGrad)" font-size="24" font-weight="${FONTS.headline.weight}" letter-spacing="${FONTS.headline.tracking}">Wildarion Technologies</text>
+  <text x="${WIDTH / 2}" y="32" text-anchor="middle" class="subhead" fill="${t.subhead}" font-size="10">GitHub Org Activity (30d)  •  AI Token Usage  •  Updated ${new Date().toLocaleDateString()}</text>
 </svg>
 `;
 }
