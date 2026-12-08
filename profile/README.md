@@ -1,11 +1,19 @@
 <div align="center">
 
-<!-- The divider under my name is my last 30 days of AI tokens, redrawn hourly
-     from my own Token Monitor worker. Nothing here is hand-updated. -->
+<!-- GitHub Activity Monitor - updates hourly from GitHub API -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/github-activity-light.svg">
+  <img src="assets/github-activity-dark.svg" alt="Wildarion Technologies GitHub Activity - commits, PRs, issues, releases, contributors" width="840">
+</picture>
+
+<br><br>
+
+<!-- Token Monitor - local Claude Code usage -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/token-monitor-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/token-monitor-light.svg">
-  <img src="assets/token-monitor-dark.svg" alt="Hello, I am Wildarion. Live AI token usage from Token Monitor." width="840">
+  <img src="assets/token-monitor-dark.svg" alt="Wildarion Technologies AI Token Usage - live from local tracker" width="840">
 </picture>
 
 </div>

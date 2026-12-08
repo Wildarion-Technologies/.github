@@ -1,0 +1,71 @@
+name: GitHub Activity Monitor
+
+on:
+  schedule:
+    - cron: '15 * * * *'  # Hourly at :15
+  workflow_dispatch: {}
+  push:
+    paths:
+      - 'profile/scripts/render-github-activity.mjs'
+      - 'profile/scripts/github-activity-tracker.mjs'
+      - 'profile/scripts/fonts.json'
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    name: Render GitHub activity cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_ACTIVITY_API: ${{ secrets.GITHUB_ACTIVITY_API }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fetch-depth: 0
+
+      - name: Configure Git
+        run: |
+          git config --global protocol.version 2
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch and cache GitHub activity data
+        id: fetch-data
+        working-directory: ./profile
+        run: |
+          # The render script will fetch from the API
+          # But we can also pre-fetch here if needed
+          echo "Using GitHub token for API access"
+
+      - name: Render GitHub activity cards
+        working-directory: ./profile
+        run: |
+          node scripts/render-github-activity.mjs
+
+      - name: Check for changes
+        id: changes
+        run: |
+          if git diff --quiet profile/assets/github-activity-dark.svg profile/assets/github-activity-light.svg; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+            echo "No changes to GitHub activity cards"
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+            echo "GitHub activity cards updated"
+          fi
+
+      - name: Commit and push updates
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git add profile/assets/github-activity-dark.svg profile/assets/github-activity-light.svg
+          git commit -m "chore: update GitHub activity cards [skip ci]"
+          git push
