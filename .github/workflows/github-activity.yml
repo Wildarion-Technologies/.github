@@ -2,7 +2,7 @@ name: GitHub Activity Monitor
 
 on:
   schedule:
-    - cron: '15 * * * *'  # Hourly at :15
+    - cron: '15 * * * *'
   workflow_dispatch: {}
   push:
     paths:
@@ -20,6 +20,7 @@ jobs:
     timeout-minutes: 15
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GH_PAT: ${{ secrets.GH_PAT }}
       GITHUB_ACTIVITY_API: ${{ secrets.GITHUB_ACTIVITY_API }}
     steps:
       - name: Checkout repository
@@ -39,23 +40,18 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Fetch and cache GitHub activity data
-        id: fetch-data
-        working-directory: ./profile
-        run: |
-          # The render script will fetch from the API
-          # But we can also pre-fetch here if needed
-          echo "Using GitHub token for API access"
-
       - name: Render GitHub activity cards
         working-directory: ./profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           node scripts/render-github-activity.mjs
+        continue-on-error: true
 
       - name: Check for changes
         id: changes
         run: |
-          if git diff --quiet profile/assets/github-activity-dark.svg profile/assets/github-activity-light.svg; then
+          if git diff --quiet assets/github-activity-dark.svg assets/github-activity-light.svg; then
             echo "changed=false" >> $GITHUB_OUTPUT
             echo "No changes to GitHub activity cards"
           else
@@ -66,6 +62,6 @@ jobs:
       - name: Commit and push updates
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git add profile/assets/github-activity-dark.svg profile/assets/github-activity-light.svg
+          git add assets/github-activity-dark.svg assets/github-activity-light.svg
           git commit -m "chore: update GitHub activity cards [skip ci]"
           git push

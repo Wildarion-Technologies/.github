@@ -2,7 +2,6 @@ name: Token Monitor Card
 
 on:
   schedule:
-    # Run every hour at minute 15
     - cron: '15 * * * *'
   workflow_dispatch: {}
   push:
@@ -20,8 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
-      # Set this in GitHub repo secrets as TOKEN_MONITOR_STATS_API
-      # Example: https://your-tunnel.ngrok-free.app/api/public/stats
       TOKEN_MONITOR_STATS_API: ${{ secrets.TOKEN_MONITOR_STATS_API }}
     steps:
       - name: Checkout repository
@@ -45,11 +42,12 @@ jobs:
         working-directory: ./profile
         run: |
           node scripts/render-wildarion-token-monitor.mjs
+        continue-on-error: true
 
       - name: Check for changes
         id: changes
         run: |
-          if git diff --quiet profile/assets/token-monitor-dark.svg profile/assets/token-monitor-light.svg; then
+          if git diff --quiet assets/token-monitor-dark.svg assets/token-monitor-light.svg; then
             echo "changed=false" >> $GITHUB_OUTPUT
             echo "No changes to token monitor cards"
           else
@@ -60,6 +58,6 @@ jobs:
       - name: Commit and push updates
         if: steps.changes.outputs.changed == 'true'
         run: |
-          git add profile/assets/token-monitor-dark.svg profile/assets/token-monitor-light.svg
+          git add assets/token-monitor-dark.svg assets/token-monitor-light.svg
           git commit -m "chore: update token monitor cards [skip ci]"
           git push
