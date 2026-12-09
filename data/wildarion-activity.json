@@ -1,16 +1,22 @@
 {
   "org": "Wildarion-Technologies",
-  "fetchedAt": "2026-12-09T04:10:22.147Z",
-  "reposScanned": 3,
-  "totalPushes": 43,
-  "strictPushEvents": 33,
-  "totalBranchCreations": 10,
-  "totalPrMerges": 7,
-  "totalCommits": 44,
-  "currentStreak": 2,
-  "longestStreak": 2,
+  "fetchedAt": "2026-12-09T17:55:38.608Z",
+  "reposScanned": 6,
+  "totalPushes": 117,
+  "strictPushEvents": 95,
+  "totalBranchCreations": 22,
+  "totalPrMerges": 14,
+  "totalCommits": 95,
+  "currentStreak": 4,
+  "longestStreak": 4,
   "activeDays": [
+    "2026-08-16",
+    "2026-08-24",
     "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-06",
+    "2026-12-07",
     "2026-12-08",
     "2026-12-09"
   ],
@@ -18,11 +24,38 @@
     {
       "name": ".github",
       "private": false,
-      "pushes": 22,
-      "strictPushEvents": 16,
-      "branchCreations": 6,
-      "prMerges": 5,
-      "commits": 23
+      "pushes": 30,
+      "strictPushEvents": 17,
+      "branchCreations": 13,
+      "prMerges": 12,
+      "commits": 31
+    },
+    {
+      "name": "visting-card",
+      "private": false,
+      "pushes": 10,
+      "strictPushEvents": 9,
+      "branchCreations": 1,
+      "prMerges": 0,
+      "commits": 10
+    },
+    {
+      "name": "wildarion",
+      "private": false,
+      "pushes": 39,
+      "strictPushEvents": 37,
+      "branchCreations": 2,
+      "prMerges": 0,
+      "commits": 17
+    },
+    {
+      "name": "wildarion-internship-portal",
+      "private": false,
+      "pushes": 17,
+      "strictPushEvents": 15,
+      "branchCreations": 2,
+      "prMerges": 0,
+      "commits": 16
     },
     {
       "name": "demo-repository",
@@ -66,14 +99,14 @@
     0,
     0,
     3,
+    5,
+    2,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    30,
-    10
+    11,
+    7,
+    34,
+    34
   ],
   "dailyDetailed": [
     {
@@ -188,13 +221,13 @@
     },
     {
       "date": "2026-12-02",
-      "pushes": 0,
-      "commits": 0
+      "pushes": 5,
+      "commits": 4
     },
     {
       "date": "2026-12-03",
-      "pushes": 0,
-      "commits": 0
+      "pushes": 2,
+      "commits": 2
     },
     {
       "date": "2026-12-04",
@@ -208,26 +241,242 @@
     },
     {
       "date": "2026-12-06",
-      "pushes": 0,
-      "commits": 0
+      "pushes": 11,
+      "commits": 11
     },
     {
       "date": "2026-12-07",
-      "pushes": 0,
-      "commits": 0
+      "pushes": 7,
+      "commits": 7
     },
     {
       "date": "2026-12-08",
-      "pushes": 30,
-      "commits": 32
+      "pushes": 34,
+      "commits": 36
     },
     {
       "date": "2026-12-09",
-      "pushes": 10,
-      "commits": 10
+      "pushes": 34,
+      "commits": 33
     }
   ],
   "recentPushes": [
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/docs-seo-summary",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T09:24:12Z",
+      "before": "0000000",
+      "after": "1581cc8"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T09:24:10Z",
+      "before": "f7ae2af",
+      "after": "b1d27df"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T09:24:07Z",
+      "before": "a84be77",
+      "after": "b454ba7"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T06:02:38Z",
+      "before": "de534f4",
+      "after": "a84be77"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T06:02:36Z",
+      "before": "6a89630",
+      "after": "f7ae2af"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:46:35Z",
+      "before": "57775bd",
+      "after": "6a89630"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "branch_creation",
+      "ref": "refs/heads/dependabot/npm_and_yarn/multer-2.5.0",
+      "actor": "dependabot[bot]",
+      "timestamp": "2026-12-09T05:38:00Z",
+      "before": "0000000",
+      "after": "083d582"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:37:16Z",
+      "before": "cd999e1",
+      "after": "4a7b8db"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/chore-add-license",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:35:01Z",
+      "before": "0000000",
+      "after": "371333e"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:34:59Z",
+      "before": "d0c9270",
+      "after": "57775bd"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:34:56Z",
+      "before": "aad30b3",
+      "after": "de534f4"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:29:06Z",
+      "before": "ec49270",
+      "after": "d0c9270"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:26:50Z",
+      "before": "0a3ef25",
+      "after": "ec49270"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/docs-add-logo",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:16:24Z",
+      "before": "0000000",
+      "after": "b9473d0"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:16:21Z",
+      "before": "04eaba9",
+      "after": "aad30b3"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:14:08Z",
+      "before": "5a73c87",
+      "after": "04eaba9"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T05:11:00Z",
+      "before": "8428315",
+      "after": "5a73c87"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:58:44Z",
+      "before": "ed9524c",
+      "after": "8428315"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:45:38Z",
+      "before": "63fa63f",
+      "after": "ed9524c"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/docs-remove-projects-svg",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:20:16Z",
+      "before": "0000000",
+      "after": "6ec4f41"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/fix-skillicons-img",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:19:00Z",
+      "before": "0000000",
+      "after": "2ada6e8"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/fix-projects-svg-and-icons",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:17:33Z",
+      "before": "0000000",
+      "after": "14c6cde"
+    },
+    {
+      "repo": ".github",
+      "type": "branch_creation",
+      "ref": "refs/heads/docs-projects-svg",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-09T04:11:56Z",
+      "before": "0000000",
+      "after": "ef921f9"
+    },
+    {
+      "repo": ".github",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "github-actions[bot]",
+      "timestamp": "2026-12-09T04:10:24Z",
+      "before": "cc665fc",
+      "after": "ad0d5d1"
+    },
     {
       "repo": ".github",
       "type": "branch_creation",
@@ -317,6 +566,42 @@
       "timestamp": "2026-12-09T03:21:57Z",
       "before": "30d0a2b",
       "after": "de5fb3d"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-08T17:06:22Z",
+      "before": "6d2cd49",
+      "after": "0a3ef25"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-08T16:57:45Z",
+      "before": "17013b0",
+      "after": "6d2cd49"
+    },
+    {
+      "repo": "visting-card",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-08T16:56:59Z",
+      "before": "0b88629",
+      "after": "17013b0"
+    },
+    {
+      "repo": "visting-card",
+      "type": "branch_creation",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-08T16:56:05Z",
+      "before": "0000000",
+      "after": "0b88629"
     },
     {
       "repo": ".github",
@@ -589,6 +874,231 @@
       "after": "d1eebdd"
     },
     {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T14:26:28Z",
+      "before": "1ed98d6",
+      "after": "cd999e1"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T13:57:28Z",
+      "before": "04d5f80",
+      "after": "1ed98d6"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T13:30:45Z",
+      "before": "723815c",
+      "after": "04d5f80"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T06:49:05Z",
+      "before": "ea53c71",
+      "after": "63fa63f"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T05:58:24Z",
+      "before": "0d9e5d3",
+      "after": "ea53c71"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T05:44:23Z",
+      "before": "4261f22",
+      "after": "0d9e5d3"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-07T04:39:45Z",
+      "before": "7987349",
+      "after": "723815c"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T17:06:21Z",
+      "before": "52a36e0",
+      "after": "7987349"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T15:27:49Z",
+      "before": "ee40dbc",
+      "after": "52a36e0"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:28:34Z",
+      "before": "b2314d5",
+      "after": "ee40dbc"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:21:45Z",
+      "before": "3e35888",
+      "after": "b2314d5"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:17:08Z",
+      "before": "49ec4d3",
+      "after": "3e35888"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:12:43Z",
+      "before": "7385d9d",
+      "after": "49ec4d3"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:07:38Z",
+      "before": "facbfb1",
+      "after": "7385d9d"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T14:00:39Z",
+      "before": "eb9d71e",
+      "after": "facbfb1"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T13:43:27Z",
+      "before": "d042b66",
+      "after": "eb9d71e"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T13:35:54Z",
+      "before": "c2fc032",
+      "after": "d042b66"
+    },
+    {
+      "repo": "wildarion-internship-portal",
+      "type": "branch_creation",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-06T13:30:09Z",
+      "before": "0000000",
+      "after": "c2fc032"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-03T06:52:56Z",
+      "before": "8274ec7",
+      "after": "4261f22"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-03T06:32:41Z",
+      "before": "99a0340",
+      "after": "8274ec7"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-02T17:07:48Z",
+      "before": "9741c89",
+      "after": "99a0340"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-02T16:58:29Z",
+      "before": "9872829",
+      "after": "9741c89"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-02T16:49:18Z",
+      "before": "736a70a",
+      "after": "9872829"
+    },
+    {
+      "repo": "wildarion",
+      "type": "force_push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-02T16:14:22Z",
+      "before": "1661a6d",
+      "after": "736a70a"
+    },
+    {
+      "repo": "wildarion",
+      "type": "branch_creation",
+      "ref": "refs/heads/legacy-backup",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-12-02T16:14:19Z",
+      "before": "0000000",
+      "after": "1661a6d"
+    },
+    {
       "repo": "demo-repository",
       "type": "push",
       "ref": "refs/heads/add-badges-to-readme",
@@ -614,6 +1124,195 @@
       "timestamp": "2026-12-01T03:19:59Z",
       "before": "0000000",
       "after": "c9f6ba3"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:20:23Z",
+      "before": "760f114",
+      "after": "1661a6d"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:20:13Z",
+      "before": "5d4a1ec",
+      "after": "760f114"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:20:01Z",
+      "before": "d7c54a9",
+      "after": "5d4a1ec"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:19:13Z",
+      "before": "2f0156b",
+      "after": "d7c54a9"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:18:37Z",
+      "before": "2139434",
+      "after": "2f0156b"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:18:29Z",
+      "before": "6462748",
+      "after": "2139434"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:18:20Z",
+      "before": "39ae845",
+      "after": "6462748"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:17:57Z",
+      "before": "a018a18",
+      "after": "39ae845"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:11:31Z",
+      "before": "0abb6b2",
+      "after": "a018a18"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:11:17Z",
+      "before": "9e90b70",
+      "after": "0abb6b2"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-24T04:11:04Z",
+      "before": "2f57a0b",
+      "after": "9e90b70"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:41:44Z",
+      "before": "a22e245",
+      "after": "2f57a0b"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:40:51Z",
+      "before": "9eb935e",
+      "after": "a22e245"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:40:13Z",
+      "before": "a819ca3",
+      "after": "9eb935e"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:40:03Z",
+      "before": "ce8f356",
+      "after": "a819ca3"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:39:53Z",
+      "before": "1b48794",
+      "after": "ce8f356"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:39:43Z",
+      "before": "013e842",
+      "after": "1b48794"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:39:32Z",
+      "before": "5fe2f5b",
+      "after": "013e842"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:39:22Z",
+      "before": "4fb4e22",
+      "after": "5fe2f5b"
+    },
+    {
+      "repo": "wildarion",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:38:54Z",
+      "before": "15c0f94",
+      "after": "4fb4e22"
+    },
+    {
+      "repo": "wildarion",
+      "type": "branch_creation",
+      "ref": "refs/heads/main",
+      "actor": "sarveshmsm15",
+      "timestamp": "2026-08-16T04:38:46Z",
+      "before": "0000000",
+      "after": "15c0f94"
     }
   ]
 }
