@@ -8,29 +8,18 @@
   <img src="../assets/wildarion-activity-dark.svg" alt="We are Wildarion Technologies — live push, commit, and streak stats." width="840">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../assets/wildarion-overview-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../assets/wildarion-overview-light.svg">
+  <img src="../assets/wildarion-overview-dark.svg" alt="Developer tools, AI workflows, and web & mobile software." width="840">
+</picture>
+
+<br>
+
+**Featured:** [`claude-chat-lean`](https://github.com/Wildarion-Technologies/claude-chat-lean) — 9-stage token optimization pipeline for Claude Code
+
+<br>
+
+[Website](https://sarveshmsm15.github.io/WILDARION/) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md) · [Code of Conduct](../CODE_OF_CONDUCT.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
+
 </div>
-
-## What Wildarion Builds
-
-Wildarion Technologies builds developer tools, AI workflow optimizations, and modern web software.
-
-## Featured Projects
-
-- **[claude-chat-lean](https://github.com/Wildarion-Technologies/claude-chat-lean)** — *Claude Token Optimizer*: a 9-stage optimization pipeline (relevance filtering, prompt caching, compression, smart model routing) for reducing token usage in Claude Code.
-
-## Tech Stack
-
-- **Languages:** TypeScript, JavaScript (Node.js), HTML/CSS
-- **Frontend & UI:** React, Vite, Framer Motion
-- **Automation:** GitHub Actions, CLI tooling
-
-## Contributing & Security
-
-- Please read our [Contributing Guidelines](../CONTRIBUTING.md) and [Code of Conduct](../CODE_OF_CONDUCT.md) before opening a pull request.
-- To report a security vulnerability, see our [Security Policy](../SECURITY.md).
-
-## Contact
-
-- **Website:** [sarveshmsm15.github.io/WILDARION](https://sarveshmsm15.github.io/WILDARION/)
-- **Email:** [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
-- **Location:** India
