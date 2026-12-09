@@ -12,6 +12,10 @@
 
 <br>
 
+**Wildarion Technologies** — AI systems, computer vision, mobile apps (iOS &amp; Android), and full-stack web engineering from Vellore, Tamil Nadu, India.
+
+<br>
+
 <sub>[CEPTRON](https://ceptronteam.netlify.app/) · [FONSI](https://fonsiteam.netlify.app/) · [ZONR](https://zonr-admin.netlify.app/app/) · [PlatzZonr (Google Play)](https://play.google.com/store/apps/details?id=com.parkspace.parkspace) · [claude-chat-lean](https://github.com/Wildarion-Technologies/claude-chat-lean) · [CodeShift](https://github.com/kaushalboii/codeshift) · [CleanYourMacKeyboard](https://kaushalboii.github.io/CleanYourMacKeyboard/)</sub>
 
 <br><br>
