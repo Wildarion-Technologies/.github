@@ -11,15 +11,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/wildarion-overview-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/wildarion-overview-light.svg">
-  <img src="assets/wildarion-overview-dark.svg" alt="Developer tools, AI workflows, and web & mobile software." width="840">
+  <img src="assets/wildarion-overview-dark.svg" alt="Kaushal Maran (Founder) and Sarvesh Maran (Co-Founder)." width="840">
 </picture>
 
 <br>
 
-Organization profile, hourly activity renderer, and shared community defaults for **Wildarion Technologies**.
+<sub>Mobile apps (iOS &amp; Android), AI &amp; computer vision systems, and full-stack web products — built from India.</sub>
 
-<br>
+<br><br>
 
-[Org Profile](https://github.com/Wildarion-Technologies) · [Website](https://sarveshmsm15.github.io/WILDARION/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift,kotlin,dart,flutter,python,ts,js,java,c,cpp,cs,html,css,react,nextjs,threejs,tailwind,nodejs,express,fastapi,pytorch,opencv,postgres,mongodb,mysql,sqlite,redis,firebase,docker,bash,git,github,figma&theme=dark&perline=11">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=swift,kotlin,dart,flutter,python,ts,js,java,c,cpp,cs,html,css,react,nextjs,threejs,tailwind,nodejs,express,fastapi,pytorch,opencv,postgres,mongodb,mysql,sqlite,redis,firebase,docker,bash,git,github,figma&theme=light&perline=11">
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,dart,flutter,python,ts,js,java,c,cpp,cs,html,css,react,nextjs,threejs,tailwind,nodejs,express,fastapi,pytorch,opencv,postgres,mongodb,mysql,sqlite,redis,firebase,docker,bash,git,github,figma&theme=dark&perline=11" alt="Languages and tools used at Wildarion Technologies">
+</picture>
+
+<br><br>
+
+[Org Profile](https://github.com/Wildarion-Technologies) · [Website](https://sarveshmsm15.github.io/WILDARION/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Email](mailto:wildarion.team@gmail.com)
 
 </div>
