@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate scripts and assets
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository (SHA-256 compatible)
+        run: |
+          git config --global protocol.version 2
+          find . -mindepth 1 -delete
+          git clone --no-checkout "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
+          git fetch origin "${{ github.ref }}"
+          git checkout FETCH_HEAD
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Syntax-check scripts
+        run: |
+          node --check scripts/fetch-org-activity.mjs
+          node --check scripts/render-org-activity.mjs
+
+      - name: Validate JSON data files
+        run: |
+          node -e "JSON.parse(require('fs').readFileSync('data/wildarion-activity.json', 'utf8'));"
+          node -e "JSON.parse(require('fs').readFileSync('scripts/fonts.json', 'utf8'));"
+
+      - name: Test SVG rendering
+        run: |
+          TMP_DIR=$(mktemp -d)
+          DASHBOARD_CARD_DIR="$TMP_DIR" node scripts/render-org-activity.mjs
+          test -s "$TMP_DIR/wildarion-activity-dark.svg"
+          test -s "$TMP_DIR/wildarion-activity-light.svg"
+          rm -rf "$TMP_DIR"
