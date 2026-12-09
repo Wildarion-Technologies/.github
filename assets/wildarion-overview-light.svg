@@ -1,6 +1,6 @@
-<svg width="840" height="122" viewBox="0 0 840 122" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Wildarion Technologies — Founders</title>
-  <desc id="desc">Kaushal Maran (Founder, Mobile and Systems) and Sarvesh Maran (Co-Founder, AI and Full-Stack).</desc>
+<svg width="840" height="202" viewBox="0 0 840 202" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Wildarion Technologies — Projects</title>
+  <desc id="desc">Flagship products built at Wildarion Technologies: CEPTRON, FONSI, ZONR PlatzZonr, and claude-chat-lean.</desc>
   <defs>
     <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#4f46e5" stop-opacity=".35"/>
@@ -12,7 +12,7 @@
     </linearGradient>
   </defs>
   <style>
-    .role { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .tag { font-family: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     .name { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
     .sub { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
     .fade-in { animation: fade .7s ease-out both; }
@@ -21,18 +21,32 @@
   </style>
 
   <g class="fade-in">
-    <!-- Founder: Kaushal Maran -->
-    <rect x="130" y="18" width="276" height="86" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
-    <circle cx="152" cy="40" r="4" fill="url(#accentDot)"/>
-    <text class="role" x="164" y="44" fill="#4f46e5" font-size="11" letter-spacing=".5">FOUNDER · @kaushalboii</text>
-    <text class="name" x="150" y="67" fill="#1F2328" font-size="15" font-weight="600">Kaushal Maran</text>
-    <text class="sub" x="150" y="87" fill="#6E7781" font-size="12">iOS (SwiftUI) · Android (Compose) · Systems</text>
+    <!-- Row 1 Left: CEPTRON -->
+    <rect x="110" y="14" width="298" height="80" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
+    <circle cx="132" cy="35" r="3.5" fill="url(#accentDot)"/>
+    <text class="tag" x="143" y="39" fill="#4f46e5" font-size="10.5" letter-spacing=".5">AI &amp; COMPUTER VISION</text>
+    <text class="name" x="130" y="61" fill="#1F2328" font-size="15" font-weight="600">CEPTRON</text>
+    <text class="sub" x="130" y="79" fill="#6E7781" font-size="12">AI exam surveillance &amp; live attendance</text>
 
-    <!-- Co-Founder: Sarvesh Maran -->
-    <rect x="434" y="18" width="276" height="86" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
-    <circle cx="456" cy="40" r="4" fill="url(#accentDot)"/>
-    <text class="role" x="468" y="44" fill="#4f46e5" font-size="11" letter-spacing=".5">CO-FOUNDER · @sarveshmsm15</text>
-    <text class="name" x="454" y="67" fill="#1F2328" font-size="15" font-weight="600">Sarvesh Maran</text>
-    <text class="sub" x="454" y="87" fill="#6E7781" font-size="12">AI &amp; Computer Vision · Full-Stack · Apps</text>
+    <!-- Row 1 Right: FONSI -->
+    <rect x="432" y="14" width="298" height="80" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
+    <circle cx="454" cy="35" r="3.5" fill="url(#accentDot)"/>
+    <text class="tag" x="465" y="39" fill="#4f46e5" font-size="10.5" letter-spacing=".5">AI OPERATING SYSTEM</text>
+    <text class="name" x="452" y="61" fill="#1F2328" font-size="15" font-weight="600">FONSI</text>
+    <text class="sub" x="452" y="79" fill="#6E7781" font-size="12">Proactive assistant · 12+ languages · offline</text>
+
+    <!-- Row 2 Left: ZONR / PlatzZonr -->
+    <rect x="110" y="108" width="298" height="80" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
+    <circle cx="132" cy="129" r="3.5" fill="url(#accentDot)"/>
+    <text class="tag" x="143" y="133" fill="#4f46e5" font-size="10.5" letter-spacing=".5">GOOGLE PLAY · WEB</text>
+    <text class="name" x="130" y="155" fill="#1F2328" font-size="15" font-weight="600">ZONR · PlatzZonr</text>
+    <text class="sub" x="130" y="173" fill="#6E7781" font-size="12">Smart parking &amp; EV charging platform</text>
+
+    <!-- Row 2 Right: claude-chat-lean -->
+    <rect x="432" y="108" width="298" height="80" rx="12" fill="#4f46e5" fill-opacity=".04" stroke="url(#cardBorder)" stroke-width="1"/>
+    <circle cx="454" cy="129" r="3.5" fill="url(#accentDot)"/>
+    <text class="tag" x="465" y="133" fill="#4f46e5" font-size="10.5" letter-spacing=".5">DEVELOPER TOOL · CLI</text>
+    <text class="name" x="452" y="155" fill="#1F2328" font-size="15" font-weight="600">claude-chat-lean</text>
+    <text class="sub" x="452" y="173" fill="#6E7781" font-size="12">9-stage Claude token optimization pipeline</text>
   </g>
 </svg>
