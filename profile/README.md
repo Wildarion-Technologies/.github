@@ -8,12 +8,6 @@
   <img src="../assets/wildarion-activity-dark.svg" alt="We are Wildarion Technologies — live push, commit, and streak stats." width="840">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/wildarion-projects-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/wildarion-projects-light.svg">
-  <img src="../assets/wildarion-projects-dark.svg" alt="CEPTRON, FONSI, ZONR PlatzZonr, and claude-chat-lean." width="840">
-</picture>
-
 <br>
 
 <sub>[CEPTRON](https://ceptronteam.netlify.app/) · [FONSI](https://fonsiteam.netlify.app/) · [ZONR](https://zonr-admin.netlify.app/app/) · [PlatzZonr (Google Play)](https://play.google.com/store/apps/details?id=com.parkspace.parkspace) · [claude-chat-lean](https://github.com/Wildarion-Technologies/claude-chat-lean) · [CodeShift](https://github.com/kaushalboii/codeshift) · [CleanYourMacKeyboard](https://kaushalboii.github.io/CleanYourMacKeyboard/)</sub>
