@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/logo.png" alt="Wildarion Technologies" width="76" />
+
 <!-- The divider under our name is the last 30 days of pushes across
      Wildarion-Technologies, redrawn hourly from GitHub activity. -->
 <picture>
@@ -18,6 +20,6 @@
 
 <br><br>
 
-[Org Profile](https://github.com/Wildarion-Technologies) · [Website](https://sarveshmsm15.github.io/WILDARION/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
+[Org Profile](https://github.com/Wildarion-Technologies) · [Website](https://wildarion-technologies.github.io/wildarion/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
 
 </div>
