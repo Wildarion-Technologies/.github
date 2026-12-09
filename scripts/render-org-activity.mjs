@@ -121,20 +121,27 @@ function buildHairlinePoints(daily) {
   return { points, endX: last[0], endY: last[1] };
 }
 
+function pluralize(value, singular, plural) {
+  return Number(value) === 1 ? singular : plural;
+}
+
 function renderSvg(data, theme) {
   const t = THEMES[theme];
-  const pushCount = exactNumber(data.totalPushes);
-  const streak = Math.round(Number(data.currentStreak) || 0);
-  const pushLabel = Number(data.totalPushes) === 1 ? 'push' : 'pushes';
-  const totalText = pushCount !== null ? `${pushCount} ${pushLabel}` : '0 pushes';
+  const pushVal = Math.max(0, Math.round(Number(data.totalPushes) || 0));
+  const commitVal = Math.max(0, Math.round(Number(data.totalCommits) || 0));
+  const streak = Math.max(0, Math.round(Number(data.currentStreak) || 0));
+
+  const pushCount = exactNumber(pushVal) ?? '0';
+  const commitCount = exactNumber(commitVal) ?? '0';
+  const totalText = `${pushCount} ${pluralize(pushVal, 'push', 'pushes')} · ${commitCount} ${pluralize(commitVal, 'commit', 'commits')}`;
   const streakText = ` · ${streak}-day streak`;
 
   const { points, endX, endY } = buildHairlinePoints(data.dailyPushes);
   const pathD = catmullRomPath(points, 0.5);
-  const alt = `Hello, I am Wildarion. ${totalText}${streakText} in ${data.org}.`;
+  const alt = `We are Wildarion Technologies. ${totalText}${streakText}.`;
 
   return `<svg width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Hello, I am Wildarion</title>
+  <title id="title">We are Wildarion Technologies</title>
   <desc id="desc">${escapeXml(alt)}</desc>
   <defs>
     <linearGradient id="rule" x1="190" y1="0" x2="${WIDTH - 190}" y2="0" gradientUnits="userSpaceOnUse">
@@ -175,7 +182,7 @@ ${FONTS.faces.map((f) => `    @font-face { font-family: '${f.family}'; font-styl
       .headline, .hairline, .pulse, .now, .counter { animation: none; }
     }
   </style>
-  <text class="headline" x="${WIDTH / 2}" y="102" text-anchor="middle" fill="${t.headline}" font-size="${FONTS.headline.size}" font-weight="${FONTS.headline.weight}" letter-spacing="${FONTS.headline.tracking}">Hello, I am ${FONTS.headline.italicName ? '<tspan font-style="italic">Wildarion</tspan>' : 'Wildarion'}</text>
+  <text class="headline" x="${WIDTH / 2}" y="102" text-anchor="middle" fill="${t.headline}" font-size="${FONTS.headline.size}" font-weight="${FONTS.headline.weight}" letter-spacing="${FONTS.headline.tracking}">We are Wildarion Technologies</text>
   <path class="hairline" pathLength="1" d="${pathD}" stroke="url(#rule)" stroke-width="1.5"/>
   <path class="pulse" pathLength="1" d="${pathD}" stroke="url(#pulseGrad)" stroke-width="1.8" stroke-dasharray=".07 1.35" stroke-dashoffset=".2" filter="url(#soften)" opacity=".85"/>
   <circle class="now" cx="${fmt(endX)}" cy="${fmt(endY)}" r="2.4" fill="${t.accent}"/>
@@ -190,7 +197,7 @@ try {
 } catch {
   FONTS = {
     faces: [],
-    headline: { family: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif", size: 42, weight: 600, tracking: '-.4', italicName: false },
+    headline: { family: "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif", size: 38, weight: 600, tracking: '-.4', italicName: false },
     mono: { family: "'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", size: 14.5, tracking: '.2' },
   };
 }
