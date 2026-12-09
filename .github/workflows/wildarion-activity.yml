@@ -1,0 +1,59 @@
+name: Wildarion Activity
+
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/wildarion-activity.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  update-activity:
+    name: Fetch Wildarion-Technologies pushes and render SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository (SHA-256 compatible)
+        run: |
+          git config --global protocol.version 2
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          find . -mindepth 1 -delete
+          git clone "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" .
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Fetch Wildarion-Technologies activity
+        env:
+          GITHUB_TOKEN: ${{ secrets.GH_PAT || secrets.GITHUB_TOKEN }}
+        run: node scripts/fetch-org-activity.mjs
+
+      - name: Render SVG cards
+        run: node scripts/render-org-activity.mjs
+
+      - name: Check for SVG changes
+        id: changes
+        run: |
+          if git diff --quiet assets/wildarion-activity-dark.svg assets/wildarion-activity-light.svg; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Commit and push updated activity
+        if: steps.changes.outputs.changed == 'true'
+        run: |
+          git add assets/wildarion-activity-dark.svg assets/wildarion-activity-light.svg data/wildarion-activity.json
+          git commit -m "chore: update Wildarion organization activity [skip ci]"
+          git push
