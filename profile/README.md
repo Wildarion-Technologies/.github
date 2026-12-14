@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="../assets/logo.png" alt="Wildarion Technologies" width="76" />
+<img src="assets/logo.png" alt="Wildarion Technologies" width="76" />
 
 <!-- The divider under our name is the last 30 days of pushes across
      Wildarion-Technologies, redrawn hourly from GitHub activity. -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../assets/wildarion-activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../assets/wildarion-activity-light.svg">
-  <img src="../assets/wildarion-activity-dark.svg" alt="We are Wildarion Technologies — live push, commit, and streak stats." width="840">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wildarion-activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wildarion-activity-light.svg">
+  <img src="assets/wildarion-activity-dark.svg" alt="We are Wildarion Technologies — live push, commit, and streak stats." width="840">
 </picture>
-
-<img src="https://skillicons.dev/icons?i=swift,kotlin,dart,flutter,python,ts,js,java,c,cpp,cs,html,css,react,nextjs,threejs,tailwind,nodejs,express,fastapi,pytorch,opencv,postgres,mongodb,mysql,sqlite,redis,firebase,docker,bash,git,github,figma&theme=dark&perline=11" alt="Languages and stack used at Wildarion Technologies">
 
 <br>
 
@@ -20,6 +18,12 @@
 
 <sub>[CEPTRON](https://ceptronteam.netlify.app/) · [FONSI](https://fonsiteam.netlify.app/) · [ZONR](https://zonr-admin.netlify.app/app/) · [PlatzZonr (Google Play)](https://play.google.com/store/apps/details?id=com.parkspace.parkspace) · [claude-chat-lean](https://github.com/Wildarion-Technologies/claude-chat-lean) · [CodeShift](https://github.com/kaushalboii/codeshift) · [CleanYourMacKeyboard](https://kaushalboii.github.io/CleanYourMacKeyboard/)</sub>
 
-[Website](https://wildarion-technologies.github.io/wildarion/) · [Contributing](../CONTRIBUTING.md) · [Security](../SECURITY.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=swift,kotlin,dart,flutter,python,ts,js,java,c,cpp,cs,html,css,react,nextjs,threejs,tailwind,nodejs,express,fastapi,pytorch,opencv,postgres,mongodb,mysql,sqlite,redis,firebase,docker,bash,git,github,figma&theme=dark&perline=11" alt="Languages and stack used at Wildarion Technologies">
+
+<br><br>
+
+[Org Profile](https://github.com/Wildarion-Technologies) · [Website](https://wildarion-technologies.github.io/wildarion/) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [wildarion.team@gmail.com](mailto:wildarion.team@gmail.com)
 
 </div>
