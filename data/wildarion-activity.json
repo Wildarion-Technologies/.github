@@ -1,12 +1,12 @@
 {
   "org": "Wildarion-Technologies",
-  "fetchedAt": "2026-12-21T08:54:53.517Z",
-  "reposScanned": 5,
-  "totalPushes": 124,
-  "strictPushEvents": 103,
-  "totalBranchCreations": 21,
+  "fetchedAt": "2026-12-21T18:57:53.873Z",
+  "reposScanned": 6,
+  "totalPushes": 133,
+  "strictPushEvents": 111,
+  "totalBranchCreations": 22,
   "totalPrMerges": 15,
-  "totalCommits": 124,
+  "totalCommits": 133,
   "currentStreak": 14,
   "longestStreak": 14,
   "activeDays": [
@@ -30,11 +30,20 @@
     {
       "name": ".github",
       "private": false,
-      "pushes": 65,
-      "strictPushEvents": 52,
+      "pushes": 66,
+      "strictPushEvents": 53,
       "branchCreations": 13,
       "prMerges": 12,
-      "commits": 66
+      "commits": 67
+    },
+    {
+      "name": "zombieverse",
+      "private": false,
+      "pushes": 8,
+      "strictPushEvents": 7,
+      "branchCreations": 1,
+      "prMerges": 0,
+      "commits": 8
     },
     {
       "name": "demo-repository",
@@ -103,7 +112,7 @@
     6,
     5,
     5,
-    1
+    10
   ],
   "dailyDetailed": [
     {
@@ -253,11 +262,92 @@
     },
     {
       "date": "2026-12-21",
-      "pushes": 1,
-      "commits": 1
+      "pushes": 10,
+      "commits": 10
     }
   ],
   "recentPushes": [
+    {
+      "repo": ".github",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "github-actions[bot]",
+      "timestamp": "2026-12-21T08:54:55Z",
+      "before": "c6cbfa9",
+      "after": "fbfbf2a"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:49:55Z",
+      "before": "97d7d9f",
+      "after": "908d521"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:45:17Z",
+      "before": "ed306db",
+      "after": "97d7d9f"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:43:04Z",
+      "before": "c95ff4c",
+      "after": "ed306db"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:39:51Z",
+      "before": "0cbede2",
+      "after": "c95ff4c"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:36:53Z",
+      "before": "f44de0b",
+      "after": "0cbede2"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:21:12Z",
+      "before": "b1b2b51",
+      "after": "f44de0b"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "push",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:16:36Z",
+      "before": "b17a90a",
+      "after": "b1b2b51"
+    },
+    {
+      "repo": "zombieverse",
+      "type": "branch_creation",
+      "ref": "refs/heads/main",
+      "actor": "kaushalboii",
+      "timestamp": "2026-12-21T07:14:26Z",
+      "before": "0000000",
+      "after": "b17a90a"
+    },
     {
       "repo": ".github",
       "type": "push",
